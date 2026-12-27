@@ -1,6 +1,8 @@
 # IFC_Funding_Estimator
 IB Computer Science Internal Assessment Product
 
+Author: Jiwoo Jung, Data Science Intern, International Finance Corporation (IFC)
+
 **Overview**
 The IFC Funding Estimator is a standalone desktop application that predicts quarterly regional funding allocations using a trained machine learning model. The system uses historical investment data to generate data-driven funding recommendations through a simple and intuitive interface.
 
